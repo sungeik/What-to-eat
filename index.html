@@ -493,6 +493,9 @@ const INGREDIENTS = [
   { "id": "mirin", "name": "맛술", "cat": "etc" },
   { "id": "dashida", "name": "멸치다시다", "cat": "etc" },
   { "id": "flour", "name": "밀가루", "cat": "etc" },
+  { "id": "bread-flour", "name": "강력분", "cat": "etc" },
+  { "id": "whole-wheat-flour", "name": "통밀가루", "cat": "etc" },
+  { "id": "yeast", "name": "이스트", "cat": "etc" },
   { "id": "chicken-stock", "name": "치킨스톡", "cat": "etc" },
   { "id": "ohyang", "name": "오향분", "cat": "etc" },
   { "id": "vinegar", "name": "식초", "cat": "etc" }
@@ -904,6 +907,29 @@ const RECIPES = [
       "물 250ml와 오향분 1/2작은술, 다진마늘 1/2큰술을 넣고 양념이 두부에 잘 묻도록 끼얹어 주세요.",
       "썰어 둔 새송이버섯·양파·대파를 두부 위에 모두 올리고 양념이 자작해질 때까지 조려 주세요.",
       "양념이 자작하게 졸면 식초 1작은술을 골고루 뿌려 마무리하세요."
+    ]
+  },
+  {
+    "id": "no-knead-baguette", "name": "무반죽 바게트", "cat": "빵", "time": 60, "diff": "보통", "serv": "2개",
+    "img": "no-knead-baguette",
+    "desc": "휴지와 발효를 거쳐 240℃에서 20분 구워 내는 무반죽 바게트예요. 치대지 않아도 겉은 바삭하고 속은 쫀득해요.",
+    "tip": "반죽은 가스가 빠지지 않도록 조심스럽게 꺼내고, 자를 때도 한 번에 무게를 맞춰 자르는 게 포인트예요. 과발효에 주의해 손가락으로 눌렀을 때 서서히 올라오는 상태에서 굽고, 완전히 식힌 뒤 썰어야 겉바속촉이 살아요. 냉장 발효로 하려면 4번만 접고 냉장고에 12~18시간 저온 숙성하세요.",
+    "source": "『무반죽 원 볼 베이킹』 고상진 지음 · 리스컴 (p.110~113)",
+    "ing": [
+      { "id": "bread-flour", "amt": "293.8g" }, { "id": "whole-wheat-flour", "amt": "18.8g" },
+      { "id": "water", "amt": "243.8g" }, { "id": "salt", "amt": "6.25g" }, { "id": "yeast", "amt": "1g" }
+    ],
+    "steps": [
+      "볼에 물 243.8g을 담고 드라이 이스트 1g을 넣어 1분간 그대로 두세요. 이스트가 가라앉기 시작하면 주걱으로 휘저어 골고루 섞어 주세요.",
+      "소금 6.25g을 넣고 주걱으로 가볍게 섞은 다음, 통밀가루 18.8g을 넣어 잘 섞어 주세요.",
+      "강력분 293.8g을 넣고 밀가루가 보이지 않을 때까지 주걱으로 섞어 반죽한 뒤, 볼에 랩을 씌워 실온에서 15분간 휴지시켜 주세요.",
+      "손에 물을 묻혀 반죽을 잡아당겨 접고, 볼을 90°씩 돌려 가며 8번 접어 주세요. ③④의 휴지-접기 과정을 모두 5회 반복하세요.",
+      "매끈해진 반죽에 다시 랩을 씌워 25~27℃에서 60~90분간 1차 발효시켜 주세요.",
+      "반죽이 두 배로 부풀면 꺼내 2등분하고, 가스가 빠져나오지 않도록 조심스럽게 말아 표면을 매끄럽게 해 주세요.",
+      "모양낸 반죽에 비닐을 덮어 실온에서 20분간 중간 발효시켜 주세요.",
+      "발효가 끝난 반죽을 밀가루를 뿌린 작업대에 뒤집어 꺼낸 뒤, 가스가 빠지지 않게 가볍게 말고 이음새 부분을 붙여 주세요.",
+      "캔버스천에 밀가루를 뿌린 다음 붙인 부분을 위로 두고 비닐을 덮어 22~24℃에서 40~50분간 2차 발효시켜 주세요.",
+      "반죽이 1.8~2배 부풀면 실리콘페이퍼로 옮겨 칼집을 내고, 240℃로 예열한 오븐에 넣어 뜨거운 물을 뿌려 스팀을 준 다음 20분간 구워 주세요."
     ]
   }
 ];
@@ -1398,7 +1424,7 @@ function renderSheet() {
     '<div class="blk-title">조리 순서 <span class="blk-sub" id="stepProg">' + done.length + ' / ' + r.steps.length + ' 단계</span></div>' + steps +
     '<div class="tip-box"><b>한 줄 팁</b>' + esc(r.tip) + '</div>' +
     ((r.source || r.sourceUrl) ?
-      '<div class="src-box"><span class="src-ico">📺</span><span class="src-text"><b>출처</b><span>' + esc(r.source || "영상 레시피") + '</span></span>' +
+      '<div class="src-box"><span class="src-ico">' + (r.sourceUrl ? "📺" : "📖") + '</span><span class="src-text"><b>출처</b><span>' + esc(r.source || "영상 레시피") + '</span></span>' +
       (r.sourceUrl ? '<a class="src-link" href="' + esc(r.sourceUrl) + '" target="_blank" rel="noopener noreferrer">영상 보러가기 →</a>' : '') + '</div>' : '') +
     '<p class="done-note" style="' + (done.length === r.steps.length ? "" : "display:none") + '" id="doneNote">모든 단계를 끝냈어요. 맛있게 드세요!</p>' +
     '<div style="margin-top:18px"><button class="btn btn-primary btn-block" data-act="sheet-save-btn" data-id="' + r.id + '">' +
