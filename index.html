@@ -575,7 +575,69 @@ const INGREDIENTS = [
   { "id": "smoked-paprika", "name": "훈제 파프리카", "cat": "etc" },
   { "id": "sherry-vinegar", "name": "셰리식초", "cat": "etc" },
   { "id": "vanilla", "name": "바닐라 페이스트", "cat": "etc" },
-  { "id": "cinnamon", "name": "시나몬 가루", "cat": "etc" }
+  { "id": "cinnamon", "name": "시나몬 가루", "cat": "etc" },
+  { "id": "banana", "name": "바나나", "cat": "veg" },
+  { "id": "blueberry", "name": "블루베리", "cat": "veg" },
+  { "id": "red-chili", "name": "홍고추", "cat": "veg" },
+  { "id": "bok-choy", "name": "청경채", "cat": "veg" },
+  { "id": "thai-chili", "name": "태국고추", "cat": "veg" },
+  { "id": "raspberry", "name": "라즈베리", "cat": "veg" },
+  { "id": "mint", "name": "민트", "cat": "veg" },
+  { "id": "bracken", "name": "고사리", "cat": "veg" },
+  { "id": "kimchi-juice", "name": "김칫국물", "cat": "veg" },
+  { "id": "apple", "name": "사과", "cat": "veg" },
+  { "id": "pear", "name": "배", "cat": "veg" },
+  { "id": "mixed-veg", "name": "채소", "cat": "veg" },
+  { "id": "oyster-mushroom", "name": "느타리버섯", "cat": "veg" },
+  { "id": "white-wood-ear", "name": "흰 목이버섯", "cat": "veg" },
+  { "id": "cherry", "name": "벚꽃 파우더", "cat": "veg" },
+  { "id": "beef-brisket", "name": "우삼겹", "cat": "meat" },
+  { "id": "beef-chadol", "name": "차돌박이", "cat": "meat" },
+  { "id": "pork-neck", "name": "목살", "cat": "meat" },
+  { "id": "pork-cutlet", "name": "돈가스용 고기", "cat": "meat" },
+  { "id": "chicken-wing", "name": "닭날개", "cat": "meat" },
+  { "id": "lap-cheong", "name": "랍청", "cat": "meat" },
+  { "id": "fresh-oyster", "name": "굴", "cat": "sea" },
+  { "id": "crab", "name": "꽃게", "cat": "sea" },
+  { "id": "salmon", "name": "연어", "cat": "sea" },
+  { "id": "mackerel", "name": "고등어", "cat": "sea" },
+  { "id": "dried-abalone", "name": "건전복", "cat": "sea" },
+  { "id": "fried-tofu", "name": "튀긴 두부", "cat": "sea" },
+  { "id": "string-cheese", "name": "스트링치즈", "cat": "dairy" },
+  { "id": "mozzarella", "name": "모차렐라 치즈", "cat": "dairy" },
+  { "id": "mascarpone", "name": "마스카르포네", "cat": "dairy" },
+  { "id": "raw-rice", "name": "쌀", "cat": "carb" },
+  { "id": "wheat-noodle", "name": "밀면", "cat": "carb" },
+  { "id": "peanut-butter", "name": "땅콩버터", "cat": "etc" },
+  { "id": "baking-powder", "name": "베이킹파우더", "cat": "etc" },
+  { "id": "food-color", "name": "식용색소", "cat": "etc" },
+  { "id": "nutella", "name": "누텔라", "cat": "etc" },
+  { "id": "powdered-sugar", "name": "슈가파우더", "cat": "etc" },
+  { "id": "sprinkles", "name": "스프링클", "cat": "etc" },
+  { "id": "chocolate", "name": "초콜릿", "cat": "etc" },
+  { "id": "perilla-oil", "name": "들기름", "cat": "etc" },
+  { "id": "beef-dashida", "name": "쇠고기다시다", "cat": "etc" },
+  { "id": "sesame-sauce", "name": "깨소스", "cat": "etc" },
+  { "id": "gim-garu", "name": "김가루", "cat": "etc" },
+  { "id": "thyme", "name": "타임", "cat": "etc" },
+  { "id": "canned-tomato", "name": "토마토 통조림", "cat": "etc" },
+  { "id": "ssamjang", "name": "쌈장", "cat": "etc" },
+  { "id": "stock-powder", "name": "육수분말", "cat": "etc" },
+  { "id": "myeolchi-aekjeot", "name": "멸치액젓", "cat": "etc" },
+  { "id": "cola", "name": "콜라", "cat": "etc" },
+  { "id": "sikhye", "name": "식혜", "cat": "etc" },
+  { "id": "espresso-powder", "name": "에스프레소 파우더", "cat": "etc" },
+  { "id": "lao-ganma", "name": "라오간마 칠리크리스프", "cat": "etc" },
+  { "id": "sambal", "name": "삼발올렉", "cat": "etc" },
+  { "id": "black-vinegar", "name": "흑식초", "cat": "etc" },
+  { "id": "rice-syrup", "name": "쌀시럽", "cat": "etc" },
+  { "id": "chili-flakes", "name": "고추플레이크", "cat": "etc" },
+  { "id": "garlic-powder", "name": "마늘가루", "cat": "etc" },
+  { "id": "corn-starch", "name": "옥수수전분", "cat": "etc" },
+  { "id": "red-sauce", "name": "빨간 양념 소스", "cat": "etc" },
+  { "id": "white-sauce", "name": "흰 소스", "cat": "etc" },
+  { "id": "gomtang-soup", "name": "사리곰탕 스프", "cat": "etc" },
+  { "id": "seasoning-mix", "name": "기타 양념", "cat": "etc" }
 ];
 
 const RECIPES = [
@@ -2095,6 +2157,1131 @@ const RECIPES = [
       "블렌더를 돌리며 올리브오일을 천천히 부어 농도를 맞춰요.",
       "간을 보고 후추로 마무리해요."
     ]
+  },
+  {
+    "id": "banana-peanut-muffin", "name": "바나나 땅콩버터 머핀 (무설탕·무밀가루)", "cat": "디저트", "time": 25, "diff": "쉬움", "serv": "6개",
+    "img": "banana-peanut-muffin",
+    "desc": "바나나와 달걀, 땅콩버터만으로 만드는 밀가루·설탕 없는 머핀.",
+    "tip": "바나나가 잘 익을수록 단맛이 강해 꿀을 줄여도 충분히 달아요.",
+    "source": "인스타그램 · @bakr_khald (좋아요 147,845)",
+    "sourceUrl": "https://www.instagram.com/reel/DUGSaf-CMxE/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "banana", "amt": "2개" },
+      { "id": "egg", "amt": "2개" },
+      { "id": "peanut-butter", "amt": "1숟가락" },
+      { "id": "blueberry", "amt": "적당량" },
+      { "id": "honey", "amt": "적당량" },
+      { "id": "vanilla", "amt": "적당량" }
+    ],
+    "steps": [
+      "바나나 2개를 볼에 담아 포크로 곱게 으깨 주세요.",
+      "으깬 바나나에 땅콩버터와 달걀, 바닐라를 넣고 매끈해질 때까지 섞어요.",
+      "블루베리나 딸기를 넣고 반죽이 부서지지 않게 가볍게 버무려요.",
+      "반죽을 머핀 틀에 3분의 2 높이까지 나눠 담아요.",
+      "180도로 예열한 오븐에서 10분간 구워 내요."
+    ]
+  },
+  {
+    "id": "mukeunji-dakbokkeumtang", "name": "묵은지 닭볶음탕", "cat": "반찬", "time": 50, "diff": "보통", "serv": "3인분",
+    "img": "mukeunji-dakbokkeumtang",
+    "desc": "톡 쏘는 묵은지와 닭고기를 고추장 양념에 졸인 얼큰한 닭볶음탕.",
+    "tip": "닭고기를 한 번 삶아 초벌하면 잡내 없이 깔끔한 맛이 나요.",
+    "source": "인스타그램 · @hamzy_1990 (좋아요 82,700)",
+    "sourceUrl": "https://www.instagram.com/reel/Da0Y8lFpJs-/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "chicken", "amt": "적당량" },
+      { "id": "kimchi", "amt": "묵은지 적당량" },
+      { "id": "gochujang", "amt": "적당량" },
+      { "id": "garlic", "amt": "다진 마늘 적당량" },
+      { "id": "gochugaru", "amt": "적당량" },
+      { "id": "water", "amt": "적당량" },
+      { "id": "potato", "amt": "적당량" },
+      { "id": "carrot", "amt": "적당량" },
+      { "id": "green-onion", "amt": "적당량" }
+    ],
+    "steps": [
+      "닭고기를 끓는 물에 넣고 한 번 삶아 초벌해 주세요.",
+      "냄비에 묵은지와 고추장, 다진 마늘, 고춧가루를 넣어요.",
+      "물과 감자, 당근, 대파를 넣고 함께 끓여요.",
+      "국물이 졸아들 때까지 은근한 불에서 끓여 완성해요."
+    ]
+  },
+  {
+    "id": "tuna-kimchi-jjigae-set", "name": "참치 김치찌개 + 계란말이 (집밥)", "cat": "국·찌개", "time": 30, "diff": "쉬움", "serv": "2인분",
+    "img": "tuna-kimchi-jjigae-set",
+    "desc": "참치와 두부를 넣고 끓인 김치찌개에 폭신한 계란말이를 곁들인 집밥 한 상.",
+    "tip": "참치캔 기름을 살짝 빼고 넣으면 국물이 담백해져요.",
+    "source": "인스타그램 · @stephaniekimchi (좋아요 71,970)",
+    "sourceUrl": "https://www.instagram.com/reel/DFkabDkyCi7/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "kimchi", "amt": "적당량" },
+      { "id": "onion", "amt": "적당량" },
+      { "id": "water", "amt": "적당량" },
+      { "id": "soy", "amt": "적당량" },
+      { "id": "fish-sauce", "amt": "액젓 적당량" },
+      { "id": "gochugaru", "amt": "적당량" },
+      { "id": "garlic", "amt": "적당량" },
+      { "id": "green-onion", "amt": "적당량" },
+      { "id": "tuna", "amt": "1캔" },
+      { "id": "tofu", "amt": "적당량" },
+      { "id": "egg", "amt": "적당량" },
+      { "id": "rice", "amt": "현미밥 적당량" }
+    ],
+    "steps": [
+      "냄비에 김치와 양파, 물을 넣고 간장·액젓·고춧가루·마늘로 양념해 끓여요.",
+      "끓어오르면 참치와 두부를 넣고 국물이 졸아들 때까지 끓여요.",
+      "양파와 대파를 섞은 계란물을 팬에 부어 계란말이를 말아요.",
+      "찌개와 계란말이를 현미밥과 함께 한 상에 내요."
+    ]
+  },
+  {
+    "id": "valentine-pink-cupcake", "name": "발렌타인 핑크 컵케이크", "cat": "디저트", "time": 45, "diff": "보통", "serv": "12개",
+    "img": "valentine-pink-cupcake",
+    "desc": "핑크 반죽에 마스카르포네 크림을 올린 발렌타인용 컵케이크.",
+    "tip": "마스카르포네는 차갑게 둔 상태로 휘핑해야 질감이 가볍게 살아요.",
+    "source": "인스타그램 · @danyresconi (좋아요 49,686)",
+    "sourceUrl": "https://www.instagram.com/reel/DF-sw_fiPXC/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "flour", "amt": "210g" },
+      { "id": "starch", "amt": "감자전분 50g" },
+      { "id": "milk", "amt": "150g" },
+      { "id": "baking-powder", "amt": "12g" },
+      { "id": "oil", "amt": "60g" },
+      { "id": "sugar", "amt": "160g" },
+      { "id": "egg", "amt": "2개" },
+      { "id": "vanilla", "amt": "적당량" },
+      { "id": "food-color", "amt": "빨간 색소 적당량" },
+      { "id": "nutella", "amt": "적당량" },
+      { "id": "mascarpone", "amt": "500g" },
+      { "id": "cream", "amt": "250g" },
+      { "id": "powdered-sugar", "amt": "80g" },
+      { "id": "sprinkles", "amt": "적당량" }
+    ],
+    "steps": [
+      "밀가루와 베이킹파우더를 함께 체 쳐 두세요.",
+      "달걀과 설탕을 휘저어 섞고 기름, 우유, 바닐라를 넣어 섞어요.",
+      "체 친 가루와 빨간 식용색소를 넣어 반죽을 만들어요.",
+      "컵케이크 틀에 반죽을 반쯤 채워 오븐에 구워요.",
+      "마스카르포네, 생크림, 슈가파우더로 프로스팅을 만들어 올리고 스프링클로 장식해요."
+    ]
+  },
+  {
+    "id": "kimchi-jjigae-chef", "name": "김치찌개 (셰프 스타일)", "cat": "국·찌개", "time": 35, "diff": "보통", "serv": "2인분",
+    "img": "kimchi-jjigae-chef",
+    "desc": "버터에 대파·마늘 향을 내고 삼겹살과 김치를 캐러멜라이즈해 끓인 셰프식 김치찌개.",
+    "tip": "김치를 충분히 볶아 캐러멜라이즈해야 국물이 깊고 개운해져요.",
+    "source": "인스타그램 · @dannygrubs (요리 @choibites, 좋아요 34,191)",
+    "sourceUrl": "https://www.instagram.com/reel/DRTGbRkEXZ9/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "kimchi", "amt": "묵은 김치 적당량" },
+      { "id": "butter", "amt": "적당량" },
+      { "id": "green-onion", "amt": "대파 흰·초록 부분 적당량" },
+      { "id": "garlic", "amt": "적당량" },
+      { "id": "pork", "amt": "삼겹살 큐브 적당량" },
+      { "id": "water", "amt": "적당량" },
+      { "id": "tofu", "amt": "적당량" }
+    ],
+    "steps": [
+      "냄비에 버터를 녹이고 대파 흰 부분과 마늘을 볶아 향을 내요.",
+      "삼겹살 큐브를 넣고 겉면이 노릇해지도록 구워요.",
+      "김치를 넣고 캐러멜라이즈될 때까지 충분히 볶아요.",
+      "물을 부어 끓이고 떠오르는 거품을 걷어요.",
+      "두부와 대파 초록 부분을 넣고 한소끔 더 끓여요."
+    ]
+  },
+  {
+    "id": "gaji-deopbap", "name": "가지덮밥", "cat": "밥", "time": 20, "diff": "쉬움", "serv": "2인분",
+    "img": "gaji-deopbap",
+    "desc": "파기름에 볶은 가지를 짭짤한 양념에 버무려 밥에 올린 덮밥.",
+    "tip": "가지는 너무 얇게 썰지 않아야 볶아도 촉촉한 식감이 남아요.",
+    "source": "인스타그램 · @okdongja1004 (좋아요 28,999)",
+    "sourceUrl": "https://www.instagram.com/reel/DMT1xr3ssQZ/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "eggplant", "amt": "4개" },
+      { "id": "onion", "amt": "1/2개" },
+      { "id": "green-onion", "amt": "1대" },
+      { "id": "oil", "amt": "적당량" },
+      { "id": "perilla-oil", "amt": "적당량" },
+      { "id": "mirin", "amt": "적당량" },
+      { "id": "sugar", "amt": "적당량" },
+      { "id": "oyster", "amt": "적당량" },
+      { "id": "beef-dashida", "amt": "적당량" },
+      { "id": "myeolchi-aekjeot", "amt": "적당량" },
+      { "id": "gochugaru", "amt": "적당량" },
+      { "id": "pepper", "amt": "적당량" }
+    ],
+    "steps": [
+      "가지를 먹기 좋은 크기로 썰고 양파는 채 썰어 두세요.",
+      "대파를 송송 썰어 식용유에 파기름을 내요.",
+      "파기름에 가지를 넣고 기름이 고루 돌도록 볶아요.",
+      "들기름, 미림, 설탕, 굴소스, 다시다, 액젓, 고춧가루, 후추 양념을 모두 넣고 볶아요.",
+      "양파를 넣고 살짝 더 볶아 밥 위에 올려요."
+    ]
+  },
+  {
+    "id": "sari-gomtang-yukgaejang-ramen", "name": "사리곰탕 육개장 라면 (성시경 레시피)", "cat": "면", "time": 15, "diff": "쉬움", "serv": "1인분",
+    "img": "sari-gomtang-yukgaejang-ramen",
+    "desc": "성시경이 소개한, 사리곰탕 스프로 끓이는 얼큰한 육개장 라면.",
+    "tip": "파기름을 넉넉히 내야 국물에 고소한 향이 확 살아요.",
+    "source": "인스타그램 · @omuk.official (좋아요 25,082)",
+    "sourceUrl": "https://www.instagram.com/reel/DQIspTxDy5i/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "green-onion", "amt": "넉넉히" },
+      { "id": "beef-brisket", "amt": "우삼겹 150g" },
+      { "id": "soy", "amt": "진간장 적당량" },
+      { "id": "gochugaru", "amt": "적당량" },
+      { "id": "water", "amt": "500ml" },
+      { "id": "myeolchi-aekjeot", "amt": "적당량" },
+      { "id": "garlic", "amt": "다진마늘 적당량" },
+      { "id": "gomtang-soup", "amt": "1봉" },
+      { "id": "ramen", "amt": "사리 1개" },
+      { "id": "egg", "amt": "1개" }
+    ],
+    "steps": [
+      "넉넉한 기름에 대파를 넣고 파기름을 내요.",
+      "우삼겹을 넣고 반쯤 익을 때까지 볶아요.",
+      "진간장을 넣고 끓이다가 고춧가루를 넣어 볶아요.",
+      "물 500ml를 붓고 끓으면 멸치액젓, 다진마늘, 스프를 넣어요.",
+      "라면사리를 넣고 2분 끓이다가 계란물을 부어 마무리해요."
+    ]
+  },
+  {
+    "id": "donkatsu-jeongsik", "name": "돈가스 정식", "cat": "밥", "time": 30, "diff": "보통", "serv": "2인분",
+    "img": "donkatsu-jeongsik",
+    "desc": "바삭하게 튀긴 돈가스에 밥과 양배추 샐러드를 곁들인 정식 한 상.",
+    "tip": "튀긴 돈가스는 채반에 세워 두면 아래쪽이 눅눅해지지 않아요.",
+    "source": "인스타그램 · @sunday_rang (좋아요 약 23,000)",
+    "sourceUrl": "https://www.instagram.com/reel/DerSfkazwFe/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "raw-rice", "amt": "적당량" },
+      { "id": "cabbage", "amt": "적당량" },
+      { "id": "pork-cutlet", "amt": "2장" },
+      { "id": "sesame-sauce", "amt": "참깨 소스 적당량" },
+      { "id": "oil", "amt": "튀김 기름 적당량" }
+    ],
+    "steps": [
+      "쌀을 씻어 밥을 지어요.",
+      "양배추를 가늘게 채 썰어 찬물에 헹궈 물기를 털어요.",
+      "돈가스를 노릇하게 튀겨 기름을 빼요.",
+      "참깨 소스를 곁들여 밥, 양배추 샐러드와 함께 담아 내요."
+    ]
+  },
+  {
+    "id": "tomato-egg-stirfry", "name": "토마토 달걀 볶음 (첸러 레시피)", "cat": "반찬", "time": 15, "diff": "쉬움", "serv": "2인분",
+    "img": "tomato-egg-stirfry",
+    "desc": "토마토와 달걀을 1:1:1 양념에 볶아낸 중식풍 집반찬.",
+    "tip": "달걀은 먼저 볶아 건져야 토마토 소스에 섞여 부서지지 않아요.",
+    "source": "인스타그램 · @mnet_official (좋아요 약 23,000)",
+    "sourceUrl": "https://www.instagram.com/reel/DeLPQhOk7F8/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "egg", "amt": "4개" },
+      { "id": "tomato", "amt": "큰 것 4개" },
+      { "id": "green-onion", "amt": "적당량" },
+      { "id": "garlic", "amt": "적당량" },
+      { "id": "oyster", "amt": "1숟가락" },
+      { "id": "soy", "amt": "1숟가락" },
+      { "id": "ketchup", "amt": "1숟가락" },
+      { "id": "sugar", "amt": "적당량" },
+      { "id": "gim-garu", "amt": "적당량" }
+    ],
+    "steps": [
+      "토마토를 한입 크기로 자르고 달걀 4개를 풀어 두세요.",
+      "뜨거운 기름에 달걀물을 부어 볶다가 반숙이 되면 건져요.",
+      "마늘을 볶다가 토마토를 넣어 소스를 만들어요.",
+      "간장, 굴소스, 케첩을 1:1:1로 넣고 설탕으로 간을 맞춰요.",
+      "건진 달걀을 다시 넣고 김가루를 뿌려 마무리해요."
+    ]
+  },
+  {
+    "id": "egg-on-toast", "name": "에그 온 토스트 (베이컨잼·플랫브레드)", "cat": "양식", "time": 90, "diff": "보통", "serv": "2인분",
+    "img": "egg-on-toast",
+    "desc": "직접 튀긴 플랫브레드에 베이컨잼과 계란을 올린 브런치 토스트.",
+    "tip": "베이컨잼은 약 40분 천천히 졸여야 단맛과 짠맛이 고르게 어우러져요.",
+    "source": "인스타그램 · @roerestaurant (좋아요 약 21,000)",
+    "sourceUrl": "https://www.instagram.com/reel/DW3aGa4DJos/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "bacon", "amt": "적당량" },
+      { "id": "sugar", "amt": "적당량" },
+      { "id": "onion", "amt": "적당량" },
+      { "id": "gochu", "amt": "고추 적당량" },
+      { "id": "garlic", "amt": "적당량" },
+      { "id": "thyme", "amt": "적당량" },
+      { "id": "apple-vinegar", "amt": "사과식초 적당량" },
+      { "id": "canned-tomato", "amt": "토마토 통조림 적당량" },
+      { "id": "water", "amt": "적당량" },
+      { "id": "smoked-paprika", "amt": "적당량" },
+      { "id": "flour", "amt": "적당량" },
+      { "id": "yogurt", "amt": "적당량" },
+      { "id": "yeast", "amt": "적당량" },
+      { "id": "oil", "amt": "적당량" },
+      { "id": "breadcrumbs", "amt": "적당량" },
+      { "id": "egg", "amt": "2개" }
+    ],
+    "steps": [
+      "베이컨을 바삭하게 튀기고 설탕과 물을 넣어 베이컨잼을 만들어요.",
+      "양파, 고추, 마늘, 타임, 사과식초, 토마토 통조림을 넣고 약 40분간 졸여요.",
+      "밀가루에 요거트, 이스트, 기름, 물을 넣어 반죽해 발효시켜요.",
+      "반죽에 빵가루를 입혀 튀겨 플랫브레드를 만들어요.",
+      "플랫브레드에 베이컨잼을 바르고 계란 프라이를 올려 완성해요."
+    ]
+  },
+  {
+    "id": "gisadang-doenjang-jjigae", "name": "기사식당 된장찌개", "cat": "국·찌개", "time": 25, "diff": "보통", "serv": "2인분",
+    "img": "gisadang-doenjang-jjigae",
+    "desc": "소고기를 먼저 볶아 된장·쌈장으로 양념하는 기사식당 스타일 된장찌개.",
+    "tip": "고기와 된장을 먼저 볶아야 찌개에 구수한 맛이 깊게 배어요.",
+    "source": "인스타그램 · @sookhanbab (좋아요 약 20,000)",
+    "sourceUrl": "https://www.instagram.com/reel/DTdHfFnCegX/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "radish", "amt": "80g" },
+      { "id": "zucchini", "amt": "50g" },
+      { "id": "onion", "amt": "1/4개" },
+      { "id": "shiitake", "amt": "적당량" },
+      { "id": "cheongyang", "amt": "2개" },
+      { "id": "red-chili", "amt": "1개" },
+      { "id": "green-onion", "amt": "적당량" },
+      { "id": "tofu", "amt": "150g" },
+      { "id": "beef", "amt": "200g" },
+      { "id": "garlic", "amt": "다진마늘 적당량" },
+      { "id": "doenjang", "amt": "1.5숟가락" },
+      { "id": "ssamjang", "amt": "1숟가락" },
+      { "id": "gochugaru", "amt": "1숟가락" },
+      { "id": "water", "amt": "800ml" },
+      { "id": "stock-powder", "amt": "적당량" }
+    ],
+    "steps": [
+      "냄비에 소고기를 넣고 겉면이 익을 때까지 볶아요.",
+      "다진마늘, 된장, 쌈장, 고춧가루를 넣고 함께 볶아요.",
+      "물 800ml와 육수분말을 넣고 끓여요.",
+      "무, 애호박, 양파, 표고버섯을 단계별로 넣어 끓여요.",
+      "두부와 대파, 청양고추, 홍고추를 넣고 잠시 더 끓여요."
+    ]
+  },
+  {
+    "id": "summer-tteokbokki", "name": "여름 떡볶이", "cat": "분식", "time": 25, "diff": "쉬움", "serv": "2인분",
+    "img": "summer-tteokbokki",
+    "desc": "버터에 볶은 토마토 소스로 졸인 산뜻한 여름 떡볶이.",
+    "tip": "토마토를 충분히 익혀야 소스에 산미와 단맛이 자연스럽게 배어요.",
+    "source": "인스타그램 · @justine_snacks (좋아요 약 15,000)",
+    "sourceUrl": "https://www.instagram.com/reel/DKkBZXHsuDU/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "tteok", "amt": "적당량" },
+      { "id": "gochujang", "amt": "적당량" },
+      { "id": "sugar", "amt": "황설탕 적당량" },
+      { "id": "soy", "amt": "적당량" },
+      { "id": "ginger", "amt": "생강 적당량" },
+      { "id": "green-onion", "amt": "적당량" },
+      { "id": "cabbage", "amt": "양배추 적당량" },
+      { "id": "tomato", "amt": "토마토 적당량" },
+      { "id": "butter", "amt": "적당량" },
+      { "id": "salt", "amt": "적당량" },
+      { "id": "oil", "amt": "적당량" }
+    ],
+    "steps": [
+      "팬에 버터를 녹이고 대파를 볶아 향을 내요.",
+      "토마토와 고추장, 황설탕, 간장, 생강을 넣어 소스를 만들어요.",
+      "양배추와 떡을 넣고 소스가 졸아들 때까지 익혀요.",
+      "소금으로 간을 맞춰 마무리해요."
+    ]
+  },
+  {
+    "id": "kongnamul-samgyeop-zzim", "name": "콩나물·대파·삼겹살 찜", "cat": "반찬", "time": 30, "diff": "쉬움", "serv": "2인분",
+    "img": "kongnamul-samgyeop-zzim",
+    "desc": "콩나물과 대파 위에 삼겹살을 올려 쪄 낸 담백한 찜 요리.",
+    "tip": "콩나물을 아래에 깔면 삼겹살 기름이 스며 콩나물이 더 고소해져요.",
+    "source": "인스타그램 · @okdongja1004 (좋아요 약 14,000)",
+    "sourceUrl": "https://www.instagram.com/reel/DQIRFeqjDHY/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "bean-sprout", "amt": "적당량" },
+      { "id": "green-onion", "amt": "넉넉히" },
+      { "id": "pork", "amt": "얇게 썬 삼겹살 적당량" },
+      { "id": "soy", "amt": "적당량" },
+      { "id": "vinegar", "amt": "적당량" },
+      { "id": "sugar", "amt": "적당량" },
+      { "id": "water", "amt": "적당량" },
+      { "id": "garlic", "amt": "다진마늘 적당량" },
+      { "id": "myeolchi-aekjeot", "amt": "적당량" }
+    ],
+    "steps": [
+      "찜기에 콩나물을 깔고 대파를 올려요.",
+      "그 위에 얇게 썬 삼겹살을 올리고 뚜껑을 덮어 쪄요.",
+      "간장, 식초, 설탕, 물, 다진마늘, 멸치액젓으로 양념장을 만들어요.",
+      "쪄 낸 삼겹살과 콩나물을 양념장에 찍어 먹어요."
+    ]
+  },
+  {
+    "id": "kimchi-jjigae-deopbap", "name": "김치찌개 덮밥", "cat": "밥", "time": 25, "diff": "쉬움", "serv": "1인분",
+    "img": "kimchi-jjigae-deopbap",
+    "desc": "김치찌개를 밥 위에 얹고 계란프라이를 올린 든든한 한 그릇.",
+    "tip": "찌개 국물을 밥알에 살짝만 부어야 마지막까지 밥이 불지 않아요.",
+    "source": "인스타그램 · @kumajaewoo (좋아요 약 13,000)",
+    "sourceUrl": "https://www.instagram.com/reel/DIBh7GSBn2i/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "pork", "amt": "다진 돼지고기 적당량" },
+      { "id": "kimchi", "amt": "적당량" },
+      { "id": "water", "amt": "적당량" },
+      { "id": "garlic", "amt": "적당량" },
+      { "id": "green-onion", "amt": "적당량" },
+      { "id": "gochujang", "amt": "적당량" },
+      { "id": "tofu", "amt": "적당량" },
+      { "id": "egg", "amt": "2개" },
+      { "id": "sausage", "amt": "적당량" },
+      { "id": "paprika", "amt": "노랑 파프리카 적당량" },
+      { "id": "rice", "amt": "1공기" },
+      { "id": "gim", "amt": "적당량" }
+    ],
+    "steps": [
+      "돼지고기를 볶다가 김치를 넣고 함께 볶아요.",
+      "물을 붓고 다진마늘, 대파, 고추장을 넣어 끓여요.",
+      "계란을 프라이로 부치고 소시지와 파프리카를 볶아요.",
+      "밥에 김을 깔고 김치찌개와 계란, 소시지를 얹어요."
+    ]
+  },
+  {
+    "id": "gul-twigim", "name": "굴 튀김", "cat": "반찬", "time": 25, "diff": "보통", "serv": "2인분",
+    "img": "gul-twigim",
+    "desc": "굴에 밀가루·계란·빵가루를 입혀 바삭하게 튀긴 굴 튀김.",
+    "tip": "굴의 물기를 완전히 빼야 튀길 때 기름이 튀지 않고 바삭해져요.",
+    "source": "인스타그램 · @choi_hun2 (좋아요 약 13,000)",
+    "sourceUrl": "https://www.instagram.com/reel/DF8SwyrOuEu/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "fresh-oyster", "amt": "적당량" },
+      { "id": "flour", "amt": "적당량" },
+      { "id": "egg", "amt": "적당량" },
+      { "id": "breadcrumbs", "amt": "적당량" },
+      { "id": "white-sauce", "amt": "적당량" }
+    ],
+    "steps": [
+      "굴을 흐르는 물에 헹궈 체에 받쳐 물기를 빼요.",
+      "굴에 밀가루, 계란물, 빵가루 순으로 골고루 입혀요.",
+      "기름에 넣어 노릇하게 튀겨내요.",
+      "접시에 담아 흰 소스에 찍어 먹어요."
+    ]
+  },
+  {
+    "id": "cherry-madeleine", "name": "벚꽃 마들렌", "cat": "디저트", "time": 40, "diff": "보통", "serv": "6개",
+    "img": "cherry-madeleine",
+    "desc": "벚꽃 파우더로 은은한 색을 낸 꽃 모양 마들렌.",
+    "tip": "반죽을 짜 넣은 뒤 한 번 식혀 구우면 마들렌 특유의 배꼽 모양이 잘 살아요.",
+    "source": "인스타그램 · @sony_in_ (좋아요 약 12,000)",
+    "sourceUrl": "https://www.instagram.com/reel/DIL1cCeSmHt/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "cherry", "amt": "적당량" },
+      { "id": "bread-flour", "amt": "박력분 적당량" },
+      { "id": "butter", "amt": "적당량" },
+      { "id": "vanilla", "amt": "적당량" },
+      { "id": "chocolate", "amt": "다크·화이트 초콜릿 적당량" }
+    ],
+    "steps": [
+      "벚꽃 파우더와 박력분, 버터, 바닐라로 반죽을 만들어요.",
+      "반죽을 꽃 모양 마들렌 틀에 짜 넣어요.",
+      "오븐에 넣어 노릇하게 구운 뒤 식혀요.",
+      "다크·화이트 초콜릿 글레이즈를 입혀 마무리해요."
+    ]
+  },
+  {
+    "id": "cheese-tuna-jumeokbap", "name": "치즈 참치 주먹밥", "cat": "밥", "time": 15, "diff": "쉬움", "serv": "2인분",
+    "img": "cheese-tuna-jumeokbap",
+    "desc": "고추장·마요네즈에 버무린 참치밥에 스트링치즈를 넣은 주먹밥.",
+    "tip": "전자레인지로 살짝 데우면 치즈가 늘어나 더 맛있어요.",
+    "source": "인스타그램 · @uue_home (좋아요 약 12,000)",
+    "sourceUrl": "https://www.instagram.com/reel/DNTEODvy-7a/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "rice", "amt": "2공기" },
+      { "id": "gochujang", "amt": "적당량" },
+      { "id": "mayo", "amt": "적당량" },
+      { "id": "sesame-oil", "amt": "적당량" },
+      { "id": "tuna", "amt": "1캔" },
+      { "id": "string-cheese", "amt": "적당량" }
+    ],
+    "steps": [
+      "밥에 고추장, 마요네즈, 참기름을 넣고 골고루 섞어요.",
+      "참치를 넣고 한 번 더 섞어 밥소를 만들어요.",
+      "스트링치즈를 잘게 썰어 준비해요.",
+      "밥을 얇게 펼쳐 치즈를 넣고 동그랗게 만 뒤 전자레인지에 약 30초 데워요."
+    ]
+  },
+  {
+    "id": "cheese-miyeok-guk", "name": "치즈 미역국", "cat": "국·찌개", "time": 10, "diff": "쉬움", "serv": "1인분",
+    "img": "cheese-miyeok-guk",
+    "desc": "끓여 둔 미역국에 치즈 한 장을 녹여 더 고소하게 먹는 별식.",
+    "tip": "치즈는 약불에서 저어야 뭉치지 않고 부드럽게 풀려요.",
+    "source": "인스타그램 · @omuk.official (좋아요 약 10,000)",
+    "sourceUrl": "https://www.instagram.com/reel/DNPTfX3hCEK/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "miyeok", "amt": "미역국 1그릇" },
+      { "id": "cheese", "amt": "1장" },
+      { "id": "pepper", "amt": "적당량" },
+      { "id": "kimchi", "amt": "적당량" },
+      { "id": "rice", "amt": "1공기" }
+    ],
+    "steps": [
+      "미역국을 냄비에 담아 따뜻하게 데워요.",
+      "미역국 위에 치즈 1장을 올리고 후추를 뿌려요.",
+      "치즈가 녹을 때까지 저어 섞어요.",
+      "김치와 밥을 곁들여 내요."
+    ]
+  },
+  {
+    "id": "kimchi-jjigae-92", "name": "김치찌개 (92세 어머니 레시피)", "cat": "국·찌개", "time": 30, "diff": "쉬움", "serv": "2인분",
+    "img": "kimchi-jjigae-92",
+    "desc": "92세 어머니가 알려 준, 김칫국물까지 아끼지 않고 넣는 김치찌개.",
+    "tip": "김칫국물을 넣어야 김치의 깊은 맛이 국물에 그대로 살아나요.",
+    "source": "인스타그램 · @candosmom92 (좋아요 약 7,300)",
+    "sourceUrl": "https://www.instagram.com/reel/DTkm2NtAfia/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "kimchi", "amt": "적당량" },
+      { "id": "water", "amt": "적당량" },
+      { "id": "green-onion", "amt": "적당량" },
+      { "id": "cheongyang", "amt": "적당량" },
+      { "id": "gochugaru", "amt": "적당량" },
+      { "id": "pork", "amt": "찌개용 돼지고기 적당량" },
+      { "id": "kimchi-juice", "amt": "적당량" },
+      { "id": "garlic", "amt": "적당량" },
+      { "id": "tofu", "amt": "적당량" }
+    ],
+    "steps": [
+      "김치를 먹기 좋게 썰어 냄비에 담고 물을 부어요.",
+      "대파와 청양고추를 썰어 넣어요.",
+      "고춧가루, 돼지고기, 김칫국물, 다진마늘, 두부를 넣어요.",
+      "간을 보고 끓여 완성해요."
+    ]
+  },
+  {
+    "id": "doenjang-jeonbok", "name": "된장찌개 (전복·버섯)", "cat": "국·찌개", "time": 25, "diff": "쉬움", "serv": "2인분",
+    "img": "doenjang-jeonbok",
+    "desc": "건전복과 흰 목이버섯의 향을 담은 담백한 된장찌개.",
+    "tip": "건전복은 충분히 불려 두어야 부드러운 식감이 살아요.",
+    "source": "인스타그램 · @jinsik_eats (좋아요 약 6,500)",
+    "sourceUrl": "https://www.instagram.com/reel/DLLaFI4ziSs/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "dried-abalone", "amt": "적당량" },
+      { "id": "white-wood-ear", "amt": "적당량" },
+      { "id": "green-onion", "amt": "적당량" },
+      { "id": "doenjang", "amt": "적당량" }
+    ],
+    "steps": [
+      "건전복과 흰 목이버섯을 손질해 냄비에 넣어요.",
+      "대파를 넣고 재료가 부드러워질 때까지 끓여요.",
+      "된장으로 간을 맞춰 마무리해요."
+    ]
+  },
+  {
+    "id": "tteokbokki-basic", "name": "떡볶이 (기본 양념)", "cat": "분식", "time": 20, "diff": "쉬움", "serv": "2인분",
+    "img": "tteokbokki-basic",
+    "desc": "물에 고추장·고춧가루·설탕·간장만 풀어 만드는 기본 떡볶이.",
+    "tip": "떡을 넣기 전에 양념을 먼저 풀어야 간이 고르게 배어요.",
+    "source": "인스타그램 · @korean_hamin (좋아요 약 6,500)",
+    "sourceUrl": "https://www.instagram.com/reel/DU0pYE6kbmu/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "water", "amt": "적당량" },
+      { "id": "gochujang", "amt": "적당량" },
+      { "id": "gochugaru", "amt": "적당량" },
+      { "id": "sugar", "amt": "적당량" },
+      { "id": "soy", "amt": "적당량" },
+      { "id": "tteok", "amt": "적당량" },
+      { "id": "fishcake", "amt": "어묵 적당량" },
+      { "id": "green-onion", "amt": "적당량" }
+    ],
+    "steps": [
+      "냄비에 물을 붓고 끓여요.",
+      "고추장, 고춧가루, 설탕, 간장을 넣어 양념을 풀어요.",
+      "떡과 어묵을 넣고 국물이 졸아들 때까지 끓여요.",
+      "대파를 올려 마무리해요."
+    ]
+  },
+  {
+    "id": "pork-neck-steak-deopbap", "name": "양념 목살 스테이크 덮밥", "cat": "밥", "time": 35, "diff": "보통", "serv": "2인분",
+    "img": "pork-neck-steak-deopbap",
+    "desc": "간장·꿀 양념에 재운 목살을 구워 밥 위에 올린 스테이크 덮밥.",
+    "tip": "고기를 재운 뒤 실온에 10분 두고 구우면 속까지 고르게 익어요.",
+    "source": "인스타그램 · @awesometable7 (좋아요 약 5,800)",
+    "sourceUrl": "https://www.instagram.com/reel/DWU1NX5z6Sr/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "pork-neck", "amt": "목살 스테이크 2장" },
+      { "id": "oil", "amt": "적당량" },
+      { "id": "onion", "amt": "적당량" },
+      { "id": "green-onion", "amt": "적당량" },
+      { "id": "red-chili", "amt": "홍고추 적당량" },
+      { "id": "cheongyang", "amt": "청고추 적당량" },
+      { "id": "soy", "amt": "적당량" },
+      { "id": "honey", "amt": "적당량" },
+      { "id": "garlic", "amt": "다진마늘 적당량" },
+      { "id": "sesame", "amt": "참깨 적당량" }
+    ],
+    "steps": [
+      "고기 겉면에 기름을 골고루 발라요.",
+      "양파와 대파, 홍고추, 청고추를 먹기 좋게 썰어요.",
+      "간장, 꿀, 다진마늘, 참깨로 양념장을 만들어 고기와 채소를 재워요.",
+      "달군 팬에 고기를 구워 한입 크기로 자르고 밥 위에 올려 참깨를 뿌려요."
+    ]
+  },
+  {
+    "id": "tuna-mu-jorim", "name": "참치 무조림", "cat": "반찬", "time": 25, "diff": "쉬움", "serv": "2인분",
+    "img": "tuna-mu-jorim",
+    "desc": "얇게 썬 무에 참치캔과 새콤달콤 양념장을 부어 끓인 무조림.",
+    "tip": "무를 얇게 썰면 양념이 속까지 빨리 배어요.",
+    "source": "인스타그램 · @okdongja1004 (좋아요 약 5,600)",
+    "sourceUrl": "https://www.instagram.com/reel/Df9ls9oszo3/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "radish", "amt": "적당량" },
+      { "id": "tuna", "amt": "2캔" },
+      { "id": "gochugaru", "amt": "적당량" },
+      { "id": "soy", "amt": "적당량" },
+      { "id": "sugar", "amt": "적당량" },
+      { "id": "vinegar", "amt": "적당량" },
+      { "id": "water", "amt": "적당량" },
+      { "id": "green-onion", "amt": "적당량" }
+    ],
+    "steps": [
+      "무를 얇게 썰어 냄비 바닥에 깔아요.",
+      "고춧가루, 간장, 설탕, 식초, 물로 양념장을 만들어요.",
+      "무 위에 참치와 양념장을 붓고 끓여요.",
+      "대파를 넣어 마무리해요."
+    ]
+  },
+  {
+    "id": "kkotge-tang-salmon-bokkeumbap", "name": "꽃게탕 + 연어 볶음밥", "cat": "국·찌개", "time": 40, "diff": "보통", "serv": "2인분",
+    "img": "kkotge-tang-salmon-bokkeumbap",
+    "desc": "꽃게탕과 연어 볶음밥을 함께 차린 든든한 한 상.",
+    "tip": "꽃게는 손질한 뒤 바로 끓여야 비린 맛 없이 시원해요.",
+    "source": "인스타그램 · @kieunse (좋아요 약 5,500)",
+    "sourceUrl": "https://www.instagram.com/reel/DY4IFdOTLs6/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "crab", "amt": "적당량" },
+      { "id": "green-onion", "amt": "적당량" },
+      { "id": "red-chili", "amt": "홍고추 적당량" },
+      { "id": "cabbage", "amt": "양배추 적당량" },
+      { "id": "kelp", "amt": "해조류 적당량" },
+      { "id": "rice", "amt": "밥 적당량" },
+      { "id": "salmon", "amt": "연어 적당량" },
+      { "id": "egg", "amt": "적당량" },
+      { "id": "mixed-veg", "amt": "채소 적당량" }
+    ],
+    "steps": [
+      "꽃게를 손질해 채소와 함께 냄비에 넣고 찌개를 끓여요.",
+      "해조류와 대파, 홍고추를 넣어 국물을 완성해요.",
+      "밥에 채소, 연어, 계란을 넣고 볶음밥을 지어요.",
+      "꽃게탕과 연어 볶음밥을 함께 상에 내요."
+    ]
+  },
+  {
+    "id": "tteokbokki-sikhye-cola", "name": "떡볶이 (식혜·콜라 활용)", "cat": "분식", "time": 20, "diff": "쉬움", "serv": "2인분",
+    "img": "tteokbokki-sikhye-cola",
+    "desc": "식혜와 콜라로 단맛을 낸, 국물까지 맛있는 떡볶이.",
+    "tip": "식혜와 콜라로 단맛을 내면 설탕 없이도 깔끔한 단맛이 나요.",
+    "source": "인스타그램 · @okdongja1004 (좋아요 약 5,500)",
+    "sourceUrl": "https://www.instagram.com/reel/DHSoOwYSiXw/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "tteok", "amt": "적당량" },
+      { "id": "gochujang", "amt": "적당량" },
+      { "id": "soy", "amt": "적당량" },
+      { "id": "syrup", "amt": "물엿 적당량" },
+      { "id": "cola", "amt": "1캔" },
+      { "id": "fried-tofu", "amt": "튀긴 두부 적당량" },
+      { "id": "green-onion", "amt": "적당량" },
+      { "id": "egg", "amt": "삶은 계란 2개" },
+      { "id": "sesame", "amt": "적당량" },
+      { "id": "gochugaru", "amt": "적당량" },
+      { "id": "sikhye", "amt": "적당량" }
+    ],
+    "steps": [
+      "대파를 먹기 좋게 썰어 두세요.",
+      "팬에 기름을 두르고 고추장, 간장, 물엿, 식혜, 콜라를 넣어요.",
+      "떡과 튀긴 두부를 넣고 국물이 졸아들 때까지 졸여요.",
+      "참깨를 뿌리고 삶은 계란을 올려 마무리해요."
+    ]
+  },
+  {
+    "id": "espresso-creme-brulee", "name": "에스프레소 바닐라 크렘 브륄레", "cat": "디저트", "time": 60, "diff": "보통", "serv": "4개",
+    "img": "espresso-creme-brulee",
+    "desc": "에스프레소 향을 더한 크렘 브륄레에 라즈베리와 민트를 곁들인 디저트.",
+    "tip": "크림을 계란에 부을 때는 천천히 저어야 계란이 익어 덩어리지지 않아요.",
+    "source": "인스타그램 · @sallysbakeblog (좋아요 약 5,400)",
+    "sourceUrl": "https://www.instagram.com/reel/DIoTwpAOJHL/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "egg", "amt": "노른자 4개" },
+      { "id": "sugar", "amt": "적당량(카라멜용 따로)" },
+      { "id": "cream", "amt": "적당량" },
+      { "id": "espresso-powder", "amt": "적당량" },
+      { "id": "vanilla", "amt": "적당량" },
+      { "id": "raspberry", "amt": "적당량" },
+      { "id": "mint", "amt": "적당량" }
+    ],
+    "steps": [
+      "노른자와 설탕을 휘저어 섞어요.",
+      "생크림에 에스프레소 파우더와 바닐라를 넣고 데워요.",
+      "뜨거운 크림을 계란에 천천히 섞어요.",
+      "라메킨에 담아 중탕으로 구운 뒤 식혀 냉장 보관해요.",
+      "설탕을 뿌려 토치로 카라멜라이즈해요.",
+      "라즈베리와 민트를 올려 내요."
+    ]
+  },
+  {
+    "id": "beef-tteokbokki", "name": "소고기 떡볶이", "cat": "분식", "time": 25, "diff": "쉬움", "serv": "2인분",
+    "img": "beef-tteokbokki",
+    "desc": "고소하게 볶은 소고기를 올린, 국물 적은 소고기 떡볶이.",
+    "tip": "소고기를 마른 팬에 먼저 볶으면 기름 없이도 고소한 맛이 살아요.",
+    "source": "인스타그램 · @jieuni.zip (좋아요 약 5,400)",
+    "sourceUrl": "https://www.instagram.com/reel/Df4BFaDpPtM/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "beef", "amt": "얇게 썬 소고기 적당량" },
+      { "id": "water", "amt": "적당량" },
+      { "id": "tteok", "amt": "적당량" },
+      { "id": "gochujang", "amt": "적당량" },
+      { "id": "gochugaru", "amt": "적당량" },
+      { "id": "soy", "amt": "액체 양념 적당량" },
+      { "id": "green-onion", "amt": "적당량" },
+      { "id": "pepper", "amt": "적당량" }
+    ],
+    "steps": [
+      "소고기를 마른 팬에 넣고 볶아 따로 건져요.",
+      "냄비에 물과 떡을 넣어요.",
+      "고추장, 고춧가루, 액체 양념을 넣고 국물이 졸아들 때까지 끓여요.",
+      "볶아 둔 소고기를 다시 넣어요.",
+      "대파와 후추를 올려 마무리해요."
+    ]
+  },
+  {
+    "id": "pork-kimchi-jjigae", "name": "돼지고기 김치찌개", "cat": "국·찌개", "time": 35, "diff": "쉬움", "serv": "3인분",
+    "img": "pork-kimchi-jjigae",
+    "desc": "삼겹살과 김치를 한 그릇 가득 넣고 끓인 진한 돼지고기 김치찌개.",
+    "tip": "물을 한 번에 넣고 끓여야 국물 맛이 맑고 깊어요.",
+    "source": "인스타그램 · @okdongja1004 (좋아요 약 5,000)",
+    "sourceUrl": "https://www.instagram.com/reel/DHw7UV_M35O/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "pork", "amt": "삼겹살 적당량" },
+      { "id": "kimchi", "amt": "큰 그릇 1개" },
+      { "id": "water", "amt": "약 1L" },
+      { "id": "soy", "amt": "적당량" },
+      { "id": "tofu", "amt": "적당량" },
+      { "id": "green-onion", "amt": "적당량" }
+    ],
+    "steps": [
+      "삼겹살을 냄비에 넣고 겉면이 익을 때까지 볶아요.",
+      "김치를 크게 한 그릇 넣고 고기와 함께 볶아요.",
+      "물 약 1L를 붓고 간장으로 간을 맞춰요.",
+      "두부와 대파를 넣고 국물이 졸아들 때까지 끓여요."
+    ]
+  },
+  {
+    "id": "godeungeo-gosari-jorim", "name": "고등어 고사리 조림", "cat": "반찬", "time": 30, "diff": "쉬움", "serv": "2인분",
+    "img": "godeungeo-gosari-jorim",
+    "desc": "고등어와 고사리를 빨간 양념 소스에 조려 낸 밥도둑 반찬.",
+    "tip": "고사리는 미리 불려 물기를 빼 두어야 양념이 잘 배어요.",
+    "source": "인스타그램 · @hanamoms_ (좋아요 약 4,800)",
+    "sourceUrl": "https://www.instagram.com/reel/Dd5xqejJkWu/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "mackerel", "amt": "고등어 필레 2장" },
+      { "id": "bracken", "amt": "건고사리 적당량" },
+      { "id": "red-sauce", "amt": "빨간 양념 소스 1봉" },
+      { "id": "green-onion", "amt": "넉넉히" }
+    ],
+    "steps": [
+      "팬에 고등어 필레를 올려요.",
+      "불린 고사리를 고등어 위에 올려요.",
+      "빨간 양념 소스를 붓고 재료를 저어 섞어요.",
+      "대파를 넉넉히 넣고 조려 마무리해요."
+    ]
+  },
+  {
+    "id": "cola-jjimdak", "name": "콜라 찜닭", "cat": "반찬", "time": 45, "diff": "보통", "serv": "3인분",
+    "img": "cola-jjimdak",
+    "desc": "콜라로 단맛을 내고 모차렐라 치즈를 올린 찜닭.",
+    "tip": "콜라를 넣으면 고기가 연해지고 양념에 은은한 단맛이 돌아요.",
+    "source": "인스타그램 · @gabiekook (좋아요 약 3,700)",
+    "sourceUrl": "https://www.instagram.com/reel/DfqPX2CPEpK/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "chicken", "amt": "닭다리 4개" },
+      { "id": "cola", "amt": "적당량" },
+      { "id": "potato", "amt": "적당량" },
+      { "id": "onion", "amt": "적당량" },
+      { "id": "carrot", "amt": "적당량" },
+      { "id": "glass-noodle", "amt": "당면 50g" },
+      { "id": "mozzarella", "amt": "적당량" },
+      { "id": "green-onion", "amt": "적당량" },
+      { "id": "red-chili", "amt": "홍고추 적당량" },
+      { "id": "sesame", "amt": "적당량" },
+      { "id": "seasoning-mix", "amt": "양념 원문에 없음" }
+    ],
+    "steps": [
+      "콜라와 양념을 섞어 냄비에 끓여요.",
+      "감자, 양파, 당근을 먹기 좋게 썰어 넣어요.",
+      "닭다리를 넣고 뚜껑을 덮어 속까지 익혀요.",
+      "당면과 물을 추가해 더 끓여요.",
+      "모차렐라 치즈를 올리고 대파, 홍고추, 참깨를 뿌려 마무리해요."
+    ]
+  },
+  {
+    "id": "usamgyeop-doenjang-jjigae", "name": "우삼겹 된장찌개", "cat": "국·찌개", "time": 20, "diff": "쉬움", "serv": "2인분",
+    "img": "usamgyeop-doenjang-jjigae",
+    "desc": "돌솥에 우삼겹을 볶아 구수하게 끓여 낸 된장찌개.",
+    "tip": "된장을 볶아야 찌개의 구수한 맛이 훨씬 진해져요.",
+    "source": "인스타그램 · @kimjinsun_lunch (좋아요 약 4,000)",
+    "sourceUrl": "https://www.instagram.com/reel/DQPIlRrEztu/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "beef-brisket", "amt": "우삼겹 150g" },
+      { "id": "zucchini", "amt": "적당량" },
+      { "id": "onion", "amt": "적당량" },
+      { "id": "gochu", "amt": "풋고추 적당량" },
+      { "id": "red-chili", "amt": "홍고추 적당량" },
+      { "id": "tofu", "amt": "적당량" },
+      { "id": "garlic", "amt": "적당량" },
+      { "id": "doenjang", "amt": "2숟가락" }
+    ],
+    "steps": [
+      "애호박과 양파를 먹기 좋게 썰어 두세요.",
+      "돌솥에 우삼겹을 넣고 볶아요.",
+      "썰어 둔 채소를 넣어 3분간 볶아요.",
+      "마늘과 된장 2숟가락을 넣고 3분 더 볶아요.",
+      "물을 붓고 끓이다가 두부를 넣어 완성해요."
+    ]
+  },
+  {
+    "id": "tteokbokki-sauce-bulk", "name": "떡볶이 소스 (대용량)", "cat": "소스", "time": 40, "diff": "보통", "serv": "4인분",
+    "img": "tteokbokki-sauce-bulk",
+    "desc": "멸치 육수와 과일·채소 퓌레로 만드는 대용량 떡볶이 소스.",
+    "tip": "소스를 한 번 졸여 두면 떡볶이를 끓일 때 간이 흔들리지 않아요.",
+    "source": "인스타그램 · @mayofoood (좋아요 약 3,600)",
+    "sourceUrl": "https://www.instagram.com/reel/DfZPiClyJQQ/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "anchovy", "amt": "마른 멸치 적당량" },
+      { "id": "kelp", "amt": "건재료로 함께" },
+      { "id": "apple", "amt": "적당량" },
+      { "id": "carrot", "amt": "적당량" },
+      { "id": "onion", "amt": "적당량" },
+      { "id": "pear", "amt": "적당량" },
+      { "id": "radish", "amt": "적당량" },
+      { "id": "gochujang", "amt": "적당량" },
+      { "id": "tteok", "amt": "적당량" },
+      { "id": "cabbage", "amt": "적당량" },
+      { "id": "fishcake", "amt": "어묵 적당량" },
+      { "id": "water", "amt": "육수 적당량" },
+      { "id": "glass-noodle", "amt": "당면 적당량" }
+    ],
+    "steps": [
+      "마른 멸치와 건재료를 망에 넣어 육수를 내요.",
+      "사과, 당근, 양파, 배, 무를 갈아 퓌레를 만들어요.",
+      "육수에 고추장과 퓌레를 넣고 졸여 소스를 완성해요.",
+      "팬에 소스, 떡, 양배추, 어묵, 육수, 당면을 넣고 볶아요."
+    ]
+  },
+  {
+    "id": "tteokbokki-ramen", "name": "떡볶이 + 라면", "cat": "분식", "time": 20, "diff": "쉬움", "serv": "2인분",
+    "img": "tteokbokki-ramen",
+    "desc": "떡·어묵·라면을 한 번에 끓여 먹는 분식 세트.",
+    "tip": "라면 사리는 마지막에 넣어야 불지 않고 쫄깃해요.",
+    "source": "인스타그램 · @jangsin1004 (좋아요 약 3,300)",
+    "sourceUrl": "https://www.instagram.com/reel/DbH-mfIJNnK/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "tteok", "amt": "떡볶이 세트 떡 적당량" },
+      { "id": "fishcake", "amt": "어묵 적당량" },
+      { "id": "ramen", "amt": "사리 1개" },
+      { "id": "seasoning-powder", "amt": "빨간 양념가루 적당량" },
+      { "id": "green-onion", "amt": "적당량" }
+    ],
+    "steps": [
+      "떡, 어묵, 라면사리를 한 쟁반에 담아요.",
+      "빨간 양념가루를 골고루 뿌리고 대파를 올려요.",
+      "물을 부어 끓이면서 먹어요."
+    ]
+  },
+  {
+    "id": "pork-doenjang-jjigae", "name": "돼지고기 된장찌개", "cat": "국·찌개", "time": 25, "diff": "쉬움", "serv": "2인분",
+    "img": "pork-doenjang-jjigae",
+    "desc": "뚝배기에 돼지고기를 볶아 끓여 낸 구수한 된장찌개.",
+    "tip": "돼지고기를 기름에 먼저 볶으면 고소한 맛이 찌개에 그대로 배어요.",
+    "source": "인스타그램 · @cook_gyuri10 (좋아요 약 2,600)",
+    "sourceUrl": "https://www.instagram.com/reel/DWq43oWEw75/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "pork", "amt": "삼겹살 큐브 적당량" },
+      { "id": "tofu", "amt": "적당량" },
+      { "id": "onion", "amt": "적당량" },
+      { "id": "sae-songi", "amt": "새송이버섯 적당량" },
+      { "id": "doenjang", "amt": "적당량" },
+      { "id": "oil", "amt": "적당량" }
+    ],
+    "steps": [
+      "두부, 양파, 새송이버섯을 먹기 좋게 손질해요.",
+      "뚝배기에 기름을 두르고 돼지고기를 볶아요.",
+      "손질한 재료와 된장을 넣고 끓여 완성해요."
+    ]
+  },
+  {
+    "id": "crispy-potato-salad", "name": "바삭한 감자 샐러드", "cat": "샐러드", "time": 30, "diff": "보통", "serv": "2인분",
+    "img": "crispy-potato-salad",
+    "desc": "납작하게 눌러 바삭하게 구운 감자에 매콤한 드레싱을 버무린 샐러드.",
+    "tip": "삶은 감자는 물기를 완전히 말린 뒤 눌러야 바삭하게 구워져요.",
+    "source": "인스타그램 · @sooni_haus (좋아요 약 2,600)",
+    "sourceUrl": "https://www.instagram.com/reel/Dd8vdx1ARwK/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "potato", "amt": "적당량" },
+      { "id": "oil", "amt": "적당량" },
+      { "id": "pepper", "amt": "적당량" },
+      { "id": "gochugaru", "amt": "적당량" },
+      { "id": "mayo", "amt": "적당량" },
+      { "id": "red-onion", "amt": "적양파 적당량" },
+      { "id": "chives", "amt": "차이브 적당량" },
+      { "id": "chili-oil", "amt": "칠리크리스프 오일 적당량" },
+      { "id": "honey", "amt": "적당량" },
+      { "id": "salt", "amt": "적당량" },
+      { "id": "ham", "amt": "햄 또는 베이컨 적당량" },
+      { "id": "parsley", "amt": "허브 적당량" }
+    ],
+    "steps": [
+      "삶은 감자를 납작하게 눌러 기름, 후추, 고춧가루를 뿌려 구워요.",
+      "마요네즈, 적양파, 차이브, 칠리오일, 꿀, 소금으로 드레싱을 만들어요.",
+      "구운 감자와 햄을 섞어 드레싱으로 버무려 완성해요."
+    ]
+  },
+  {
+    "id": "spicy-noodles", "name": "매운 국수 (Yummy Noodles)", "cat": "면", "time": 20, "diff": "보통", "serv": "1인분",
+    "img": "spicy-noodles",
+    "desc": "라오간마와 삼발올렉으로 매콤하게 비빈 태국식 국수.",
+    "tip": "뜨거운 기름을 마지막에 부어야 향신료 향이 확 올라와요.",
+    "source": "인스타그램 · @e__naa (좋아요 약 2,600)",
+    "sourceUrl": "https://www.instagram.com/reel/Dam4_WAJnXc/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "lao-ganma", "amt": "1숟가락" },
+      { "id": "sambal", "amt": "삼발올렉 1.5숟가락" },
+      { "id": "black-vinegar", "amt": "1/4컵" },
+      { "id": "soy", "amt": "0.5숟가락" },
+      { "id": "rice-syrup", "amt": "2숟가락" },
+      { "id": "bok-choy", "amt": "청경채 적당량" },
+      { "id": "pork", "amt": "돼지고기 적당량" },
+      { "id": "wheat-noodle", "amt": "밀면 1인분" },
+      { "id": "green-onion", "amt": "적당량" },
+      { "id": "thai-chili", "amt": "태국고추 적당량" },
+      { "id": "chili-flakes", "amt": "1작은술" },
+      { "id": "olive-oil", "amt": "1.5숟가락" }
+    ],
+    "steps": [
+      "흑식초 1/4컵과 쌀시럽 2숟가락을 섞어 두요.",
+      "청경채를 데쳐 찬물에 헹궈 물기를 빼요.",
+      "돼지고기와 면을 삶아 건져요.",
+      "면, 고기, 청경채에 대파, 고추, 삼발 1.5숟가락, 간장 0.5숟가락, 라오간마 1숟가락, 고추플레이크를 넣어요.",
+      "뜨거운 올리브오일 1.5숟가락을 부어 골고루 비벼요."
+    ]
+  },
+  {
+    "id": "chadol-doenjang-sulbap", "name": "차돌 된장술밥", "cat": "밥", "time": 20, "diff": "쉬움", "serv": "1인분",
+    "img": "chadol-doenjang-sulbap",
+    "desc": "차돌박이와 된장·고추장으로 끓인 국물을 밥에 얹어 먹는 술밥.",
+    "tip": "술밥은 국물이 밥알 반 정도만 잠기게 부어야 맛있어요.",
+    "source": "인스타그램 · @omuk.official (좋아요 약 2,400)",
+    "sourceUrl": "https://www.instagram.com/reel/DWGRgMyDYz2/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "beef-chadol", "amt": "차돌박이 200g" },
+      { "id": "garlic", "amt": "1숟가락" },
+      { "id": "doenjang", "amt": "2숟가락" },
+      { "id": "gochujang", "amt": "1숟가락" },
+      { "id": "gochugaru", "amt": "적당량" },
+      { "id": "water", "amt": "500ml" },
+      { "id": "myeolchi-aekjeot", "amt": "1숟가락" },
+      { "id": "zucchini", "amt": "적당량" },
+      { "id": "onion", "amt": "적당량" },
+      { "id": "green-onion", "amt": "적당량" },
+      { "id": "tofu", "amt": "적당량" },
+      { "id": "rice", "amt": "1공기" }
+    ],
+    "steps": [
+      "차돌박이를 냄비에 넣고 볶아요.",
+      "다진마늘 1숟가락을 넣어 함께 볶아요.",
+      "된장 2숟가락과 고추장 1숟가락을 넣어 볶아요.",
+      "고춧가루, 물 500ml, 멸치액젓을 넣어 끓여요.",
+      "애호박, 양파, 대파, 두부를 넣고 끓인 뒤 밥에 얹어 먹어요."
+    ]
+  },
+  {
+    "id": "samgyeop-kimchi-bokkeumbap", "name": "삼겹살 김치볶음밥", "cat": "밥", "time": 20, "diff": "쉬움", "serv": "2인분",
+    "img": "samgyeop-kimchi-bokkeumbap",
+    "desc": "삼겹살과 버터로 고소하게 볶은 김치볶음밥.",
+    "tip": "밥을 넣은 뒤 물을 조금 부어 뚜껑을 덮으면 속까지 뜨겁게 익어요.",
+    "source": "인스타그램 · @suji6620 (좋아요 약 2,300)",
+    "sourceUrl": "https://www.instagram.com/reel/DM4XBg8P2Tz/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "pork", "amt": "얇게 썬 삼겹살 적당량" },
+      { "id": "green-onion", "amt": "적당량" },
+      { "id": "butter", "amt": "적당량" },
+      { "id": "soy", "amt": "진간장 적당량" },
+      { "id": "ham", "amt": "적당량" },
+      { "id": "pepper", "amt": "적당량" },
+      { "id": "kimchi", "amt": "적당량" },
+      { "id": "rice", "amt": "백미·잡곡밥 2공기" },
+      { "id": "water", "amt": "적당량" },
+      { "id": "chives", "amt": "쪽파 적당량" },
+      { "id": "garlic", "amt": "다진마늘 적당량" }
+    ],
+    "steps": [
+      "삼겹살을 팬에 넣고 볶아요.",
+      "대파, 버터, 진간장을 넣어 함께 볶아요.",
+      "햄과 후추를 넣어요.",
+      "김치를 넣고 충분히 볶아요.",
+      "밥을 넣고 물을 부어 뚜껑을 덮어 익힌 뒤 쪽파와 마늘을 올려 섞어요."
+    ]
+  },
+  {
+    "id": "airfryer-yangnyeom-chicken-wing", "name": "에어프라이어 양념 치킨윙", "cat": "반찬", "time": 40, "diff": "쉬움", "serv": "2인분",
+    "img": "airfryer-yangnyeom-chicken-wing",
+    "desc": "에어프라이어로 바삭하게 구운 닭날개에 양념 소스를 버무린 치킨윙.",
+    "tip": "전분을 얇게 입혀야 에어프라이어에서도 겉이 바삭해져요.",
+    "source": "스레드 · @pov_husband (좋아요 약 2,000)",
+    "sourceUrl": "https://www.threads.com/@pov_husband/post/DNyJk4PQAfo",
+    "sourceType": "threads",
+    "ing": [
+      { "id": "chicken-wing", "amt": "닭날개 적당량" },
+      { "id": "salt", "amt": "적당량" },
+      { "id": "garlic-powder", "amt": "마늘가루 적당량" },
+      { "id": "corn-starch", "amt": "옥수수전분 적당량" },
+      { "id": "gochujang", "amt": "적당량" },
+      { "id": "soy", "amt": "적당량" },
+      { "id": "honey", "amt": "적당량" },
+      { "id": "garlic", "amt": "다진마늘 적당량" },
+      { "id": "tteok", "amt": "불린 떡 적당량" }
+    ],
+    "steps": [
+      "닭날개를 먹기 좋은 크기로 잘라요.",
+      "소금, 마늘가루, 옥수수전분을 닭날개에 골고루 입혀요.",
+      "에어프라이어 350°F(약 177°C)에 넣어 노릇하게 구워요.",
+      "고추장, 간장, 꿀, 다진마늘로 양념 소스를 만들어요.",
+      "구운 닭날개를 소스에 버무리고 불린 떡을 곁들여요."
+    ]
+  },
+  {
+    "id": "claypot-rice", "name": "클레이팟 라이스 (랍청·표고·청경채)", "cat": "밥", "time": 40, "diff": "보통", "serv": "2인분",
+    "img": "claypot-rice",
+    "desc": "닭육수로 지은 밥에 랍청과 표고, 청경채와 계란을 올린 클레이팟 라이스.",
+    "tip": "랍청과 표고는 밥이 익기 직전에 올려야 향이 살아 있어요.",
+    "source": "스레드 · @cookingforlevi (좋아요 1,955)",
+    "sourceUrl": "https://www.threads.com/@cookingforlevi/post/DL9x1V2uXWp",
+    "sourceType": "threads",
+    "ing": [
+      { "id": "raw-rice", "amt": "쌀 2컵" },
+      { "id": "lap-cheong", "amt": "적당량" },
+      { "id": "bok-choy", "amt": "청경채 적당량" },
+      { "id": "shiitake", "amt": "표고버섯 적당량" },
+      { "id": "egg", "amt": "2개" },
+      { "id": "chicken-stock", "amt": "닭육수 2컵" }
+    ],
+    "steps": [
+      "닭육수로 쌀을 안쳐 밥을 지어요.",
+      "랍청과 표고버섯을 올려 육즙이 밥에 배게 익혀요.",
+      "청경채를 데쳐 밥 위에 올려요.",
+      "계란 프라이를 올려 완성해요."
+    ]
+  },
+  {
+    "id": "samgyeop-doenjang-jjigae", "name": "간단 삼겹살 된장찌개", "cat": "국·찌개", "time": 20, "diff": "쉬움", "serv": "2인분",
+    "img": "samgyeop-doenjang-jjigae",
+    "desc": "된장을 물에 풀어 삼겹살과 채소를 넣고 끓인 간단 된장찌개.",
+    "tip": "된장은 체에 걸러 풀면 국물이 매끈해져요.",
+    "source": "인스타그램 · @okdongja1004 (좋아요 약 1,900)",
+    "sourceUrl": "https://www.instagram.com/reel/DJ0Dl_PMLUT/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "pork", "amt": "삼겹살 적당량" },
+      { "id": "water", "amt": "적당량" },
+      { "id": "doenjang", "amt": "적당량" },
+      { "id": "dashida", "amt": "멸치육수분말 적당량" },
+      { "id": "onion", "amt": "적당량" },
+      { "id": "zucchini", "amt": "적당량" },
+      { "id": "tofu", "amt": "적당량" },
+      { "id": "green-onion", "amt": "적당량" },
+      { "id": "garlic", "amt": "적당량" },
+      { "id": "sugar", "amt": "적당량" }
+    ],
+    "steps": [
+      "냄비에 물을 붓고 된장을 풀어요.",
+      "멸치육수분말을 넣어 끓여요.",
+      "삼겹살과 양파, 애호박, 두부, 대파를 넣어요.",
+      "다진마늘과 설탕으로 간을 맞춰 끓여요."
+    ]
+  },
+  {
+    "id": "japchae", "name": "잡채", "cat": "면", "time": 35, "diff": "보통", "serv": "4인분",
+    "img": "japchae",
+    "desc": "당면과 고기, 채소를 하나씩 볶아 만드는 기본 잡채.",
+    "tip": "재료를 따로 볶아야 각 재료의 식감과 색이 살아 있어요.",
+    "source": "인스타그램 · @mrs_river10 (좋아요 약 1,900)",
+    "sourceUrl": "https://www.instagram.com/reel/DgYZKN6y34T/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "glass-noodle", "amt": "당면 적당량" },
+      { "id": "carrot", "amt": "적당량" },
+      { "id": "onion", "amt": "적당량" },
+      { "id": "beef", "amt": "소고기 적당량" },
+      { "id": "oyster-mushroom", "amt": "느타리버섯 적당량" },
+      { "id": "spinach", "amt": "시금치 적당량" },
+      { "id": "seasoning-mix", "amt": "양념 원문에 없음" }
+    ],
+    "steps": [
+      "당면을 물에 불려 두세요.",
+      "당근, 양파, 소고기를 채 썰어요.",
+      "버섯과 시금치를 손질해요.",
+      "당근, 양파, 소고기, 버섯을 순서대로 볶아요.",
+      "시금치를 넣어 숨을 죽이고 당면을 소스와 함께 볶아 섞어요."
+    ]
+  },
+  {
+    "id": "ham-veg-egg-roll", "name": "계란말이 (햄·야채)", "cat": "반찬", "time": 15, "diff": "쉬움", "serv": "4인분",
+    "img": "ham-veg-egg-roll",
+    "desc": "햄과 야채를 듬뿍 넣어 도톰하게 말아 낸 계란말이.",
+    "tip": "계란물을 얇게 부어 두세 번 접으면 도톰하고 촉촉해져요.",
+    "source": "인스타그램 · @eden_table (좋아요 약 1,900)",
+    "sourceUrl": "https://www.instagram.com/reel/DDeXbqFPYl1/",
+    "sourceType": "instagram",
+    "ing": [
+      { "id": "egg", "amt": "10개" },
+      { "id": "ham", "amt": "다진 햄 적당량" },
+      { "id": "paprika", "amt": "빨간 파프리카 적당량" },
+      { "id": "carrot", "amt": "당근 적당량" },
+      { "id": "green-onion", "amt": "대파 적당량" },
+      { "id": "sausage", "amt": "소시지 적당량" }
+    ],
+    "steps": [
+      "계란 10개를 볼에 풀어 주세요.",
+      "다진 햄, 파프리카, 당근, 대파, 소시지를 넣고 섞어요.",
+      "팬에 계란물을 부어 얇게 익히며 접어 말아요.",
+      "한 김 식힌 뒤 먹기 좋게 썰어요."
+    ]
   }
 ];
 
@@ -2588,8 +3775,8 @@ function renderSheet() {
     '<div class="blk-title">조리 순서 <span class="blk-sub" id="stepProg">' + done.length + ' / ' + r.steps.length + ' 단계</span></div>' + steps +
     '<div class="tip-box"><b>한 줄 팁</b>' + esc(r.tip) + '</div>' +
     ((r.source || r.sourceUrl) ?
-      '<div class="src-box"><span class="src-ico">' + (r.sourceType === "instagram" ? "📸" : (r.sourceUrl ? "📺" : "📖")) + '</span><span class="src-text"><b>출처</b><span>' + esc(r.source || "영상 레시피") + '</span></span>' +
-      (r.sourceUrl ? '<a class="src-link" href="' + esc(r.sourceUrl) + '" target="_blank" rel="noopener noreferrer">' + (r.sourceType === "instagram" ? "게시물 보러가기" : "영상 보러가기") + ' →</a>' : '') + '</div>' : '') +
+      '<div class="src-box"><span class="src-ico">' + (r.sourceType === "instagram" ? "📸" : (r.sourceType === "threads" ? "🧵" : (r.sourceUrl ? "📺" : "📖"))) + '</span><span class="src-text"><b>출처</b><span>' + esc(r.source || "영상 레시피") + '</span></span>' +
+      (r.sourceUrl ? '<a class="src-link" href="' + esc(r.sourceUrl) + '" target="_blank" rel="noopener noreferrer">' + ((r.sourceType === "instagram" || r.sourceType === "threads") ? "게시물 보러가기" : "영상 보러가기") + ' →</a>' : '') + '</div>' : '') +
     '<p class="done-note" style="' + (done.length === r.steps.length ? "" : "display:none") + '" id="doneNote">모든 단계를 끝냈어요. 맛있게 드세요!</p>' +
     '<div style="margin-top:18px"><button class="btn btn-primary btn-block" data-act="sheet-save-btn" data-id="' + r.id + '">' +
       (on ? "저장한 레시피예요" : "이 레시피 저장하기") + '</button></div>';
